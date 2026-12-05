@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Westmoreland Biology // LCARS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- MOBILE TOGGLE -->
+    <input type="checkbox" id="menu-toggle">
+
+    <label for="menu-toggle" class="menu-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+
+    <!-- LCARS SIDEBAR -->
+    <nav class="sidebar">
+
+       
+        <div class="lcars-label">
+            WESTMORELAND
+            <span>BIOLOGY</span>
+        </div>
+
+        <div class="nav-section">
+            <div class="section-title">PRIMARY SYSTEMS</div>
+
+            <a href="index.html" class="nav-link active">
+                <div class="nav-bar"></div>
+                <span>HOME</span>
+            </a>
+
+            <a href="AP1.html" class="nav-link">
+                <div class="nav-bar"></div>
+                <span>AP 1</span>
+            </a>
+
+              <a href="AP2.html" class="nav-link">
+                <div class="nav-bar"></div>
+                <span>AP 2</span>
+            </a>
+
+             <a href="BIO1.html" class="nav-link">
+                <div class="nav-bar"></div>
+                <span>Bio 1</span>
+            </a>
+
+            <a href="BIO2.html" class="nav-link">
+                <div class="nav-bar"></div>
+                <span>Bio 2</span>
+            </a>
+
+            <a href="MICRO.html" class="nav-link">
+                <div class="nav-bar"></div>
+                <span>Micro</span>
+            </a>
+
+            <a href="CALENDAR.html" class="nav-link">
+                <div class="nav-bar"></div>
+                <span>Calendar</span>
+            </a>
+
+            <a href="WEATHER.html" class="nav-link">
+                <div class="nav-bar"></div>
+                <span>Weather</span>
+            </a>
+         
+        </div>
+
+        <div class="nav-section">
+            <div class="section-title">EXTERNAL LINKS</div>
+
+            <a href="https://www.youtube.com/@ezekielpatterson2394"
+               target="_blank"
+               class="nav-link external">
+                <div class="nav-bar"></div>
+                <span>▶ YOUTUBE</span>
+            </a>
+
+             <a href="https://d2l.westmoreland.edu/d2l/home"
+               target="_blank"
+               class="nav-link external">
+                <div class="nav-bar"></div>
+                <span>🧠 D2L</span>
+            </a>
+        </div>
+
+        <div class="sidebar-footer">
+            <div>LABORATORY SYSTEM</div>
+            <div>ONLINE</div>
+        </div>
+
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+
+        <!-- TOP LCARS HEADER -->
+        <header class="lcars-header">
+
+            <div class="header-left">
+                <span class="header-code">BIO-LAB</span>
+                <span class="header-title">WESTMORELAND BIOLOGY</span>
+            </div>
+
+            
+
+            <div class="header-right">
+
+            <div class="system-time">
+                 <span id="clock">--:--:--</span>
+            </div>
+
+            <div class="system-date">
+                <span id="date">--- --, ----</span>
+            </div>
+        </div>
+
+        </header>
+
+
+        <!-- HERO -->
+        <section class="card hero">
+
+            <div class="card-header">
+                <div class="card-tab orange"></div>
+                <span>WELCOME</span>
+            </div>
+
+            <img src="images/Color_Logo.webp"
+                 class="hero-logo"
+                 alt="Westmoreland Biology Banner">
+
+            <div class="hero-divider"></div>
+
+            <p class="hero-text">
+                INFORMATION AND LINKS FOR BIOLOGY LABORATORIES
+            </p>
+
+        </section>
+
+
+        <!-- WELCOME -->
+        <section class="card">
+
+            <div class="card-header">
+                <div class="card-tab purple"></div>
+                <span>BIOLOGY LAB</span>
+            </div>
+
+            <h1>Welcome to Westmoreland Biology</h1>
+
+            <p>
+                We are here to help!
+                Use the buttons to navigate to your course page.
+                There is also Calendar and Weather information.
+            </p>
+
+        </section>
+
+
+      
+        <!-- FOOTER -->
+        <footer class="lcars-footer">
+
+            <div class="footer-bar"></div>
+
+            <span>
+                WESTMORELAND BIOLOGY // LABORATORY INFORMATION SYSTEM
+            </span>
+
+            <div class="footer-bar small"></div>
+
+        </footer>
+
+    </main>
+
+</div>
+
+        <script>
+
+        /* =========================================================
+        LCARS SYSTEM CLOCK
+        ========================================================= */
+
+        function updateClock() {
+
+            const now = new Date();
+
+
+            /* TIME */
+
+            const time = now.toLocaleTimeString("en-US", {
+
+                hour: "numeric",
+
+                minute: "2-digit",
+
+                second: "2-digit"
+
+            });
+
+
+            /* DATE */
+
+            const date = now.toLocaleDateString("en-US", {
+
+                month: "long",
+
+                day: "numeric",
+
+                year: "numeric"
+
+            });
+
+
+            /* UPDATE DISPLAY */
+
+            document.getElementById("clock").textContent = time;
+
+            document.getElementById("date").textContent =
+                date.toUpperCase();
+
+        }
+
+
+        /* INITIAL UPDATE */
+
+        updateClock();
+
+
+        /* UPDATE EVERY SECOND */
+
+        setInterval(updateClock, 1000);
+
+        </script>
+</body>
+</html>

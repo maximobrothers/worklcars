@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MICRO // Westmoreland Biology</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+<div class="layout">
+
+    <!-- MOBILE TOGGLE -->
+    <input type="checkbox" id="menu-toggle">
+
+    <label for="menu-toggle" class="menu-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+
+
+    <!-- LCARS SIDEBAR -->
+    <nav class="sidebar">
+
+        
+
+        <div class="lcars-label">
+            WESTMORELAND
+            <span>BIOLOGY</span>
+        </div>
+
+         <div class="nav-section">
+            <div class="section-title">PRIMARY SYSTEMS</div>
+
+            <a href="index.html" class="nav-link">
+                <div class="nav-bar"></div>
+                <span>HOME</span>
+            </a>
+
+            <a href="AP1.html" class="nav-link">
+                <div class="nav-bar"></div>
+                <span>AP 1</span>
+            </a>
+
+              <a href="AP2.html" class="nav-link">
+                <div class="nav-bar"></div>
+                <span>AP 2</span>
+            </a>
+
+             <a href="BIO1.html" class="nav-link">
+                <div class="nav-bar"></div>
+                <span>Bio 1</span>
+            </a>
+
+            <a href="BIO2.html" class="nav-link">
+                <div class="nav-bar"></div>
+                <span>Bio 2</span>
+            </a>
+
+            <a href="MICRO.html" class="nav-link">
+                <div class="nav-bar"></div>
+                <span>Micro</span>
+            </a>
+
+            <a href="CALENDAR.html" class="nav-link">
+                <div class="nav-bar"></div>
+                <span>Calendar</span>
+            </a>
+
+            <a href="WEATHER.html" class="nav-link active">
+                <div class="nav-bar"></div>
+                <span>Weather</span>
+            </a>
+         
+        </div>
+
+
+        <div class="nav-section">
+
+            <div class="section-title">
+                EXTERNAL LINKS
+            </div>
+
+            <a href="https://www.youtube.com/@ezekielpatterson2394"
+               target="_blank"
+               class="nav-link external">
+                <div class="nav-bar"></div>
+                <span>▶ YOUTUBE</span>
+            </a>
+
+            <a href="https://d2l.westmoreland.edu/d2l/home"
+               target="_blank"
+               class="nav-link external">
+                <div class="nav-bar"></div>
+                <span>🧠 D2L</span>
+            </a>
+
+        </div>
+
+
+        <div class="sidebar-footer">
+
+            <div>COURSE SYSTEM</div>
+
+            <div>Weather</div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+
+
+        <!-- HEADER -->
+        <header class="lcars-header">
+
+            <div class="header-left">
+
+                <span class="header-code">
+                    Current
+                </span>
+
+                <span class="header-title">
+                    Youngwood Weather 
+                </span>
+
+            </div>
+
+            <div class="header-right">
+                2026 Autumn
+            </div>
+
+        </header>
+
+
+        <!-- COURSE TITLE -->
+        <section class="card">
+
+            <div class="card-header">
+
+                <div class="card-tab orange"></div>
+
+                <span>
+                    Seasonal INFORMATION
+                </span>
+
+            </div>
+
+
+            <h1>
+                About Weather
+            </h1>
+
+        </section>
+
+
+        <!-- CALENDAR -->
+       <section class="card">
+
+    <div class="card-header">
+        <div class="card-tab orange"></div>
+        <span>WEATHER LOCATIONS</span>
+    </div>
+
+            <div class="weather-locations">
+
+            <button
+                class="weather-location active"
+                data-lat="40.2406"
+                data-lon="-79.5764"
+                data-name="YOUNGWOOD, PA">
+                YOUNGWOOD
+            </button>
+
+            <button
+                class="weather-location"
+                data-lat="40.3215"
+                data-lon="-79.3839"
+                data-name="LATROBE, PA">
+                LATROBE
+            </button>
+
+            <button
+                class="weather-location"
+                data-lat="40.6215"
+                data-lon="-79.1525"
+                data-name="INDIANA, PA">
+                INDIANA
+            </button>
+
+            <button
+                class="weather-location"
+                data-lat="40.4287"
+                data-lon="-79.6975"
+                data-name="MURRYSVILLE, PA">
+                MURRYSVILLE
+            </button>
+
+            </div>
+            
+        <div class="weather-current-location">
+
+            <span>SELECTED LOCATION</span>
+
+            <strong id="weather-location">
+                YOUNGWOOD, PA
+            </strong>
+
+        </div>
+
+    </section>
+
+           <div class="weather-container">
+
+                <iframe
+                    id="windy-map"
+                    src="https://embed.windy.com/embed2.html?lat=40.2406&lon=-79.5764&detailLat=40.2406&detailLon=-79.5764&zoom=10&level=surface&overlay=radar&product=radar&menu=true&message=true&marker=true&calendar=now&pressure=false&type=map&location=coordinates&detail=true&metricWind=mph&metricTemp=F&metricRain=in&radarRange=-1"
+                    width="100%"
+                    height="700"
+                    frameborder="0">
+                </iframe>
+
+            </div>
+
+        </section>
+
+
+        <!-- WEEKLY LINKS -->
+       
+
+
+        <!-- FOOTER -->
+        <footer class="lcars-footer">
+
+            <div class="footer-bar"></div>
+
+            <span>
+                YOUNGWOOD // WEATHER
+            </span>
+
+            <div class="footer-bar small"></div>
+
+        </footer>
+
+
+    </main>
+
+</div>
+
+<script>
+
+const weatherButtons =
+    document.querySelectorAll(".weather-location");
+
+const windyMap =
+    document.getElementById("windy-map");
+
+
+weatherButtons.forEach(button => {
+
+    button.addEventListener("click", function() {
+
+        const lat = this.dataset.lat;
+
+        const lon = this.dataset.lon;
+
+        const name = this.dataset.name;
+
+
+        const windyURL =
+            "https://embed.windy.com/embed2.html" +
+            "?lat=" + lat +
+            "&lon=" + lon +
+            "&detailLat=" + lat +
+            "&detailLon=" + lon +
+            "&zoom=10" +
+            "&level=surface" +
+            "&overlay=radar" +
+            "&product=radar" +
+            "&menu=true" +
+            "&message=true" +
+            "&marker=true" +
+            "&calendar=now" +
+            "&pressure=false" +
+            "&type=map" +
+            "&location=coordinates" +
+            "&detail=true" +
+            "&metricWind=mph" +
+            "&metricTemp=F" +
+            "&metricRain=in" +
+            "&radarRange=-1";
+
+
+        windyMap.src = windyURL;
+
+
+        /* Update active button */
+
+        weatherButtons.forEach(btn => {
+
+            btn.classList.remove("active");
+
+        });
+
+        this.classList.add("active");
+
+
+        /* Update location display if present */
+
+        const locationDisplay =
+            document.getElementById("weather-location");
+
+        if (locationDisplay) {
+
+            locationDisplay.textContent = name;
+
+        }
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
